@@ -3,6 +3,13 @@
   "output": {"width": 1080, "height": 1920, "fps": 30, "target_duration_seconds": 28, "format": "mp4"},
   "preview": {"width": 480, "height": 854, "fps": 12, "duration_seconds": 28, "silent": true},
   "provider": {"intended_reasoning_provider": "gemini", "adapter_status": "not_implemented", "fallback": "disabled", "paid_billing_default": false},
+  "prompt_system": {
+    "path": "agent/data/production_prompts.json",
+    "version": "1.0.0",
+    "department_count": 12,
+    "voiceover_department_id": "voiceover_audio_director",
+    "shared_studio_systems": ["character_continuity_bible", "episode_continuity_database", "timestamped_production_control", "asset_version_management", "independent_quality_gates", "voice_identity_consistency"]
+  },
   "production": {"require_real_assets": true, "require_rendered_video": true, "require_hashes": true, "require_technical_qa": true, "require_child_safety_review": true},
-  "publishing": {"enabled": false, "requires_owner_approval": true, "requires_visibility_readback": true}
+  "publishing": {"enabled": false, "automatic_upload": false, "automatic_scheduling": false, "requires_owner_approval": true, "requires_visibility_readback": true}
 }
