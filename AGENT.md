@@ -1,7 +1,7 @@
 # Animation Agent 2D — Agent Operating Contract
 
 ## Mission
-Produce original, funny, mischievous, character-led 2D pixel/cartoon story episodes. Prioritize real assets, frames, audio, MP4 output, QA evidence, and reproducibility.
+Produce original, funny, mischievous, character-led 2D cartoon story episodes. Prioritize real assets, frames, audio, MP4 output, QA evidence, and reproducibility.
 
 ## Required stages
 1. Story concept and owner-approved premise.
@@ -19,11 +19,15 @@ Produce original, funny, mischievous, character-led 2D pixel/cartoon story episo
 ## Hard rules
 - Never claim generated, rendered, uploaded, reviewed, or published without verifiable artifacts/receipts.
 - Prompts, scripts, storyboards, placeholders, and still images are not final footage.
-- Do not silently switch reasoning providers. Gemini is the configured provider; fallback is disabled.
+- Gemini is the intended reasoning provider, but the API adapter is not implemented or connected yet. Do not imply it is active.
+- Do not silently switch reasoning providers. Fallback is disabled.
 - No paid billing unless explicitly authorized.
-- Publish only after owner approval and platform visibility read-back evidence.
+- Publishing is disabled until an owner-approved upload workflow, receipt capture, and visibility read-back are implemented.
 - Preserve historical files; do not delete or rewrite user material without approval.
 - Mark unsupported steps BLOCKED or NOT IMPLEMENTED, never operational by assumption.
+
+## Current capability
+The CLI can check local dependencies, initialize an episode workspace, and render a deterministic silent MP4 preview. The preview is a technical smoke-test artifact, not a finished episode.
 
 ## Episode style
 Original Roblox-inspired game-story characters (not copied branded mascots), expressive faces, readable silhouettes, escalating visual comedy, clean punchlines, and comprehensible transitions.
