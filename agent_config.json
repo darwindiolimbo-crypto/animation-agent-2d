@@ -1,0 +1,7 @@
+{
+  "project": "Animation Agent 2D",
+  "output": {"width": 1080, "height": 1920, "fps": 30, "format": "mp4"},
+  "provider": {"reasoning": "gemini", "fallback": "disabled", "paid_billing_default": false},
+  "production": {"require_real_assets": true, "require_rendered_video": true, "require_hashes": true, "require_technical_qa": true, "require_child_safety_review": true},
+  "publishing": {"requires_owner_approval": true, "requires_visibility_readback": true}
+}
