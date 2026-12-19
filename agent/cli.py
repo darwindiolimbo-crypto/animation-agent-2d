@@ -42,7 +42,7 @@ def main():
     n.add_argument("slug")
     r = sub.add_parser("render-preview", help="Render an original silent MP4 preview")
     r.add_argument("--output", default="out/preview.mp4")
-    r.add_argument("--seconds", type=float, default=8)
+    r.add_argument("--seconds", type=float, default=28)
     r.add_argument("--width", type=int, default=480)
     r.add_argument("--height", type=int, default=854)
     r.add_argument("--fps", type=int, default=12)
