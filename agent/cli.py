@@ -34,6 +34,27 @@ def new_project(slug):
     return 0
 
 
+def show_prompts(args):
+    from .prompts import get_department_prompt, load_prompt_system
+
+    data = load_prompt_system()
+    if args.action == "list":
+        for department in data["departments"]:
+            print(f"{department['order']:02d}. {department['id']} — {department['name']}")
+        print("\nShared studio systems:")
+        for key in data["shared_studio_systems"]:
+            print(f"- {key}")
+        print("\nPublishing enabled: false")
+        return 0
+    try:
+        department = get_department_prompt(args.department_id)
+    except KeyError:
+        print(f"Unknown department ID: {args.department_id}", file=sys.stderr)
+        return 2
+    print(json.dumps(department, indent=2, ensure_ascii=False))
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(prog="animation-agent")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -46,6 +67,9 @@ def main():
     r.add_argument("--width", type=int, default=480)
     r.add_argument("--height", type=int, default=854)
     r.add_argument("--fps", type=int, default=12)
+    p = sub.add_parser("prompts", help="List or inspect the professional V2 production prompts")
+    p.add_argument("action", choices=("list", "show"))
+    p.add_argument("department_id", nargs="?")
     args = parser.parse_args()
     if args.command == "doctor":
         return doctor()
@@ -57,6 +81,12 @@ def main():
         print(f"PREVIEW_RENDERED: {path}")
         print("This is a silent technical preview, not a completed episode or a published video.")
         return 0
+    if args.command == "prompts":
+        if args.action == "show" and not args.department_id:
+            parser.error("prompts show requires a department_id")
+        if args.action == "list" and args.department_id:
+            parser.error("prompts list does not accept a department_id")
+        return show_prompts(args)
     return 2
 
 
