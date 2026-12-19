@@ -15,6 +15,11 @@ animation-agent render-preview --output out/preview.mp4
 
 The preview defaults to four 7-second story beats (28 seconds), 480×854 at 12fps. For the intended delivery specification, the production target remains 1080×1920 at 30fps; that full-resolution final pipeline is not implemented yet.
 
+
+## Optional DebGPT terminal setup
+
+To install DebGPT as an optional developer-side LLM terminal client in a project-local virtual environment, see [docs/DEBGPT_SETUP.md](docs/DEBGPT_SETUP.md). This does not yet connect DebGPT to the animation production pipeline or enable model calls.
+
 ## What works now
 
 - Environment preflight for Python, Pillow, NumPy, FFmpeg and FFprobe.
