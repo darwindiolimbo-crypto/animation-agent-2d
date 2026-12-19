@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+*.mp4
+*.wav
+*.mp3
+work/
+frames/
+out/
