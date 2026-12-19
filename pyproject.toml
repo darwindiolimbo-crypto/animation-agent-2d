@@ -1,12 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "animation-agent-2d"
-version = "0.1.0"
+version = "0.2.0"
 description = "A reproducible AI-assisted 2D animation short production agent"
 requires-python = ">=3.10"
 dependencies = ["Pillow>=10", "numpy>=1.24"]
 
 [project.scripts]
 animation-agent = "agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agent*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
