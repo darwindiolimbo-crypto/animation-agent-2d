@@ -1,7 +1,8 @@
 {
   "project": "Animation Agent 2D",
-  "output": {"width": 1080, "height": 1920, "fps": 30, "format": "mp4"},
-  "provider": {"reasoning": "gemini", "fallback": "disabled", "paid_billing_default": false},
+  "output": {"width": 1080, "height": 1920, "fps": 30, "target_duration_seconds": 28, "format": "mp4"},
+  "preview": {"width": 480, "height": 854, "fps": 12, "duration_seconds": 28, "silent": true},
+  "provider": {"intended_reasoning_provider": "gemini", "adapter_status": "not_implemented", "fallback": "disabled", "paid_billing_default": false},
   "production": {"require_real_assets": true, "require_rendered_video": true, "require_hashes": true, "require_technical_qa": true, "require_child_safety_review": true},
-  "publishing": {"requires_owner_approval": true, "requires_visibility_readback": true}
+  "publishing": {"enabled": false, "requires_owner_approval": true, "requires_visibility_readback": true}
 }
