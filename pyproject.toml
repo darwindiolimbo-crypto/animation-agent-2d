@@ -1,0 +1,12 @@
+[project]
+name = "animation-agent-2d"
+version = "0.1.0"
+description = "A reproducible AI-assisted 2D animation short production agent"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10", "numpy>=1.24"]
+
+[project.scripts]
+animation-agent = "agent.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
