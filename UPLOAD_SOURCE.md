@@ -1,0 +1,1 @@
+This repository scaffold is based on the uploaded Animation-Agent-2D source package. The original kit contains renderer, audio, timing, and example scripts. This note is retained as provenance; verify the kit files are present before attempting a production run.
